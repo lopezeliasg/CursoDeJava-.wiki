@@ -18,9 +18,9 @@
 ***
 ### > _Ejemplos:_ 
 
-![Ejemplo 1](https://ibb.co/syCzQB0)
+![Ejemplo 1 - Herencia](https://drive.google.com/file/d/1brHKdH-PiXo-_dtkNFYHWvvLtlzb0MMC/view?usp=sharing)
 
-![Ejemplo 2](https://ibb.co/xHKH7hp)
+![Ejemplo 2 - Jerarquía](https://drive.google.com/file/d/1gDg8pf_DoJeTAED7L9l0fpGnvqR_yCuu/view?usp=sharing)
 
 ```
 public class Perro 
