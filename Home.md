@@ -18,9 +18,9 @@
 ***
 ### > _Ejemplos:_ 
 
-![Ejemplo 1 - Herencia](https://drive.google.com/file/d/1brHKdH-PiXo-_dtkNFYHWvvLtlzb0MMC/view?usp=sharing)
+![Ejemplo 1 - Herencia](https://github.com/lopezeliasg/CursoDeJava-/blob/main/2022-08-15%20(1).png)
 
-![Ejemplo 2 - Jerarquía](https://drive.google.com/file/d/1gDg8pf_DoJeTAED7L9l0fpGnvqR_yCuu/view?usp=sharing)
+![Ejemplo 2 - Jerarquía](https://github.com/lopezeliasg/CursoDeJava-/blob/main/2022-08-15%20(2).png)
 
 ```
 public class Perro 
